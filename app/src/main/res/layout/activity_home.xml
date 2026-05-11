@@ -1,0 +1,181 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/pastel_gradient_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="@string/hi_user"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#424242"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <GridLayout
+            android:columnCount="2"
+            android:rowCount="3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:alignmentMode="alignMargins"
+            android:columnOrderPreserved="false"
+            android:useDefaultMargins="true">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btnMemoryBook"
+                android:layout_width="0dp"
+                android:layout_height="150dp"
+                android:layout_columnWeight="1"
+                android:elevation="6dp"
+                app:cardBackgroundColor="#FFE0E0"
+                app:cardCornerRadius="20dp">
+
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView android:src="@drawable/ic_book" android:layout_width="50dp" android:layout_height="50dp"/>
+                    <TextView android:text="@string/memory_book"
+                    android:textColor="#444"
+                    android:textSize="16sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btnAddPerson"
+                android:layout_width="0dp"
+                android:layout_height="150dp"
+                android:layout_columnWeight="1"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="#E0F7FA"
+                android:elevation="6dp">
+
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView android:src="@drawable/ic_add_person" android:layout_width="50dp" android:layout_height="50dp"/>
+                    <TextView android:text="@string/add_person"
+                    android:textColor="#444"
+                    android:textSize="16sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btnAnalytics"
+                android:layout_width="0dp"
+                android:layout_height="150dp"
+                android:layout_columnWeight="1"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="#FFF9C4"
+                android:elevation="6dp">
+
+                <LinearLayout android:gravity="center" android:orientation="vertical"
+                    android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:src="@drawable/ic_analytics" android:layout_width="50dp" android:layout_height="50dp"/>
+                    <TextView
+                        android:text="@string/analytics"
+                        android:textColor="#444"
+                        android:textSize="16sp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btnEmergency"
+                android:layout_width="0dp"
+                android:layout_height="150dp"
+                android:layout_columnWeight="1"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="#F8BBD0"
+                android:elevation="6dp">
+
+                <LinearLayout android:gravity="center" android:orientation="vertical"
+                    android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:src="@drawable/ic_emergency" android:layout_width="50dp" android:layout_height="50dp"/>
+                    <TextView android:text="Emergency"
+                    android:textColor="#444"
+                    android:textSize="16sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btnProfile"
+                android:layout_width="0dp"
+                android:layout_height="150dp"
+                android:layout_columnWeight="1"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="#E1BEE7"
+                android:elevation="6dp">
+
+                <LinearLayout android:gravity="center" android:orientation="vertical"
+                    android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:src="@drawable/ic_profile" android:layout_width="50dp" android:layout_height="50dp"/>
+                    <TextView android:text="Profile"
+                    android:textColor="#444"
+                    android:textSize="16sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btnAddEvent"
+                android:layout_width="0dp"
+                android:layout_height="150dp"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:elevation="6dp"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="#FFF3E0">
+
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:src="@drawable/ic_add_event"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_marginBottom="8dp"
+                        android:contentDescription="@string/add_event_icon" />
+
+                    <TextView
+                        android:text="Add Event"
+                        android:textColor="#444"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>

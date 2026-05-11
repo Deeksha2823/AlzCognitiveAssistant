@@ -1,0 +1,19 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="24dp"
+    android:gravity="center" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Email input -->
+    <EditText android:id="@+id/regEmail"
+        android:hint="Email" android:inputType="textEmailAddress"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <!-- Password input -->
+    <EditText android:id="@+id/regPassword"
+        android:hint="Password" android:inputType="textPassword"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <!-- Register button -->
+    <Button android:id="@+id/regButton"
+        android:text="Register" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

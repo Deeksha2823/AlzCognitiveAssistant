@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AlzCognitiveAssistant</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="hi_user">Hi User👋</string>
+    <string name="memory_book">Memory Book</string>
+    <string name="add_person">Add Person</string>
+    <string name="analytics">Analytics</string>
+    <string name="add_event_icon">Add Event Icon</string>
+</resources>
